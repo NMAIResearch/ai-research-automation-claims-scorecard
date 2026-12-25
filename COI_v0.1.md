@@ -1,6 +1,7 @@
 # Conflict of interest, v0.1
 
-Replaces the v0 statement in `README.md` and `SOURCES.md`. Applied on mint, not before.
+The statement for version 0.1 of 13 August 2026. For version 0.1.1 a model of OpenAI, also a graded party,
+took part in the review; the README has the current statement.
 
 ## The disclosure
 
@@ -28,11 +29,9 @@ They are not co-authors and they hold no view.
 ## The limitation the author cannot remove
 
 Text drafted by a language model can carry errors that are locally plausible, consistent in tone
-with the surrounding prose, and therefore able to survive review. Several methods have been
-deployed to reduce this, including explicit instructions and internal red-teaming, cross-lab blindspots checks, but the author
-does not claim the review is
-exhaustive. Corrections are logged against the DOI when surfaced, and `CHANGELOG.md` carries them
-in full, including corrections to the published v0.
+with the surrounding prose, and therefore able to survive review. The author does not claim that the
+review is exhaustive. Corrections are logged against the DOI when they surface, and `CHANGELOG.md` lists
+them.
 
 ## Scope
 
