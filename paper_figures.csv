@@ -1,0 +1,142 @@
+place,figure,printed,kind,file,row,in_source,relation
+Summary,claims,58,counted,,claims,,
+Summary,companies,27,counted,,companies,,
+Summary,claims with an exact base,21,counted,,exact,,
+Summary,claims with a published method,4,counted,,method,,
+Summary,companies that gave their share of code for two dates,8,counted,,two_dates,,
+Summary,of them with a higher share on the same base,2,counted,,kept_higher,,
+Summary,of them with another base,6,counted,,base_changed,,
+Summary,forecasts whose date has passed,5,counted,,forecasts_passed,,
+Entry rule and tests,names of companies,28,counted,,names,,
+Entry rule and tests,companies searched,38,counted,,searched,,
+Entry rule and tests,makers of large AI models,14,counted,,makers,,
+Entry rule and tests,other companies,24,counted,,others,,
+Entry rule and tests,transcripts searched,330,counted,,transcripts,,
+Entry rule and tests,companies with transcripts,32,counted,,companies_with_transcripts,,
+Entry rule and tests,"letters, slides and transcripts from investor pages",132,counted,,documents,,
+Entry rule and tests,companies with such documents,15,counted,,companies_with_documents,,
+Entry rule and tests,companies without a claim,11,counted,,without_claim,,
+Entry rule and tests,claims with an exact base,21,counted,,exact,,
+Entry rule and tests,claims with a base in part,28,counted,,in_part,,
+Entry rule and tests,claims without a base,9,counted,,none,,
+Entry rule and tests,open forecasts,2,counted,,forecasts_open,,
+Entry rule and tests,average mark,0.60,counted,,average,,
+Entry rule and tests,claims with a published method,4,counted,,method,,
+Share of code,claims about code,16,counted,,code_claims,,
+Share of code,of them with an exact base,5,counted,,code_exact,,
+Share of code,the others,11,counted,,code_other,,
+Share of code,"Google DeepMind, September, per cent of pull requests with more than 75% AI code",91,counted,,deepmind_september,,
+Share of code,the same in April,44,counted,,deepmind_april,,
+Share of code,"pull requests not handed over whole, September, per cent",88,counted,,deepmind_not_whole,,
+Figures that change their base,companies that gave their share of code for two dates,8,counted,,two_dates,,
+Figures that change their base,of them with another base,6,counted,,base_changed,,
+Figures that change their base,of them with a higher share on the same base,2,counted,,kept_higher,,
+Other work,claims about other work,17,counted,,work_claims,,
+Other work,of them with an exact base,9,counted,,work_exact,,
+Other work,of them about customer support,12,counted,,work_support,,
+Output and speed,claims about output,23,counted,,output_claims,,
+Output and speed,of them with an exact base,7,counted,,output_exact,,
+Output and speed,of them with a base in part,9,counted,,output_part,,
+Output and speed,of them without a base,7,counted,,output_none,,
+Outside measurements,claims,58,counted,,claims,,
+Forecasts whose date has passed,forecasts whose date has passed,5,counted,,forecasts_passed,,
+Forecasts whose date has passed,open forecasts,2,counted,,forecasts_open,,
+Limits,claims read in a third party's transcripts of calls,21,counted,,read_in_transcripts,,
+Limits,claims read in transcripts of other recordings,5,counted,,read_in_recordings,,
+Limits,claims read in a tracker,2,counted,,read_in_tracker,,
+Limits,claims read in the press or on a supplier's page,3,counted,,read_in_press,,
+Limits,claims with an exact base and a published method,3,counted,,exact_with_method,,
+Limits,claims with an exact base without the precaution for Anthropic,22,counted,,exact_without_precaution,,
+Verification,sources,94,counted,,sources,,
+Changes in version 0.2,claims with an exact base,21,counted,,exact,,
+Summary,"AI's share of merged code around the first date, per cent",22,cited,facts_v0.2.csv,F48,22% of code,same
+Summary,"AI's share of code soon after the second date, per cent",52,cited,facts_v0.2.csv,F49,51.9%,rounded
+Share of code,"pull requests that still needed people, per cent",88,cited,facts_v0.2.csv,F02,about 88%,same
+Figures that change their base,"Airbnb, issues that start with the assistant, per cent",45,cited,facts_v0.2.csv,F05,Nearly 45%,same
+Other work,"Anthropic, lines of work",542,cited,facts_v0.2.csv,F15,542 workstreams,same
+Other work,"OpenAI, October, first report",46,cited,facts_v0.2.csv,F10,to 46%,same
+Other work,"OpenAI, last day of its data",18th,cited,facts_v0.2.csv,F10,ended on October 18,in words
+Other work,"OpenAI, October, later chart",40.5,cited,facts_v0.2.csv,F11,0.405,per cent of 1
+Other work,"OpenAI, November",45.2,cited,facts_v0.2.csv,F12,0.452,per cent of 1
+Output and speed,"Anthropic, code merged per engineer and day, times 2024",8,cited,facts_v0.2.csv,F06,merging 8,same
+Output and speed,"Anthropic, code contributed per engineer, times 2024",45,cited,facts_v0.2.csv,F07,over 45 times,same
+Output and speed,"OpenAI, lines per contributor, times the average before 2025",7,cited,facts_v0.2.csv,F09,7.15,rounded
+Output and speed,"Robinhood, commits per engineer, per cent up",50,cited,facts_v0.2.csv,F54,up 50%,same
+Outside measurements,"METR, times the earlier rate",1.9,cited,facts_v0.2.csv,F17,1.9x,same
+Outside measurements,"METR, interval, lower end",1.5,cited,facts_v0.2.csv,F17,1.5-2.8x,same
+Outside measurements,"METR, interval, upper end",2.8,cited,facts_v0.2.csv,F17,2.8x,same
+Outside measurements,"METR, interval, per cent",95,cited,facts_v0.2.csv,F17,95% confidence,same
+Outside measurements,"Harvard, workers","720,542",cited,facts_v0.2.csv,F20,"720,542 workers",same
+Outside measurements,"Harvard, firms",655,cited,facts_v0.2.csv,F20,655 firms,same
+Outside measurements,"Harvard, pull requests opened, per cent",35.7,cited,facts_v0.2.csv,F21,35.7% for pull requests opened,same
+Outside measurements,"Harvard, finished tasks, per cent",13.7,cited,facts_v0.2.csv,F22,13.7% on issues,same
+Outside measurements,"Harvard, finished larger projects, per cent",18.0,cited,facts_v0.2.csv,F22,18.0% on epics,same
+Outside measurements,"Meta, changes to internal platforms, per cent",220,cited,facts_v0.2.csv,F23,220 per cent,same
+Outside measurements,"Meta, changes that reached users, per cent",36,cited,facts_v0.2.csv,F23,36 per cent,same
+Outside measurements,"Anthropic, lines of code, times",30,cited,facts_v0.2.csv,F25,about 30 times,same
+Outside measurements,"Anthropic, completed work, times",9,cited,facts_v0.2.csv,F25,about nine times,in words
+Outside measurements,"Microsoft's researchers, merged pull requests, per cent",24,cited,facts_v0.2.csv,F26,roughly 24%,same
+Outside measurements,"commits studied, million",7.8,cited,facts_v0.2.csv,F27,"7,837,946 commits",millions
+Outside measurements,"Atlassian's index, companies",227,cited,facts_v0.2.csv,F29,227 companies,same
+Outside measurements,"AI's code still there, April, per cent",80,cited,facts_v0.2.csv,F47,from 80%,same
+Outside measurements,"the same, September",59,cited,facts_v0.2.csv,F47,to 59%,same
+Outside measurements,"the same, October",68,cited,facts_v0.2.csv,F47,to 68%,same
+Forecasts whose date has passed,"DX, share of merged code, per cent",22,cited,facts_v0.2.csv,F48,22% of code,same
+Forecasts whose date has passed,"DX, companies",266,cited,facts_v0.2.csv,F48,266 companies,same
+Forecasts whose date has passed,"DX, share of code, April to June 2026, per cent",52,cited,facts_v0.2.csv,F49,51.9%,rounded
+Forecasts whose date has passed,"DX, companies, April to June 2026",400,cited,facts_v0.2.csv,F49,over 400 companies,same
+Forecasts whose date has passed,"Atlassian's index, October 2026, per cent",70,cited,facts_v0.2.csv,F29,to 70% in October,same
+Forecasts whose date has passed,"GitHub, pull requests started by agents, March 2026, per cent",17,cited,facts_v0.2.csv,F50,17% in March,same
+Forecasts whose date has passed,"the same, September 2026",40,cited,facts_v0.2.csv,F50,more than 40%,same
+Forecasts whose date has passed,"months to 'most, maybe all'",6,cited,facts_v0.2.csv,F28,six to twelve months,in words
+Forecasts whose date has passed,"the same, upper end",12,cited,facts_v0.2.csv,F28,six to twelve months,in words
+Rules on outside checks,"Anthropic's prospectus, share of contributions, per cent",90,cited,facts_v0.2.csv,F42,over 90%,same
+Rules on outside checks,first year of the audited statements,2023,cited,facts_v0.2.csv,F44,2024 and 2023,same
+Rules on outside checks,last year of the audited statements,2025,cited,facts_v0.2.csv,F43,"December 31, 2025",same
+Prior art,"tracker, figures",28,cited,facts_v0.2.csv,F36,28 on-record figures,same
+Prior art,"tracker, companies",13,cited,facts_v0.2.csv,F36,13 companies,same
+Prior art,"index, indicators",100,cited,facts_v0.2.csv,F37,100 FMTI indicators,same
+Share of code,"Anthropic: On 30 November, its agents wrote 96.4% of the changes merged into its main codebase",30,cited,claims_v0.2.csv,A16,30,same
+Share of code,"Anthropic: On 30 November, its agents wrote 96.4% of the changes merged into its main codebase",96.4,cited,claims_v0.2.csv,A16,96.4%,same
+Share of code,"Google DeepMind: In 91% of September's pull requests for production code, AI wrote more than 75% of the code",75,cited,claims_v0.2.csv,A01,75%,same
+Share of code,"Intuit: In 70% of its pull requests, AI delivered the code",70,cited,claims_v0.2.csv,A03,70%,same
+Share of code,Spotify: 73% of pull requests are attributed to AI,73,cited,claims_v0.2.csv,A02,73%,same
+Share of code,Uber: More than 70% of pull requests are attributed to AI agents,70,cited,claims_v0.2.csv,A04,70%,same
+Share of code,Coinbase: Roughly 100% of everything merged into its codebase is AI-generated,100,cited,claims_v0.2.csv,A06,100%,same
+Share of code,Google: 75% of all new code is AI-generated and approved by engineers,75,cited,claims_v0.2.csv,A07,75%,same
+Share of code,SAP: 35% of the code is automated,35,cited,claims_v0.2.csv,A13,35%,same
+Share of code,Shopify: Well over 50% of its code is written by AI,50,cited,claims_v0.2.csv,A10,50%,same
+Share of code,Workday: More than 50% of committed code is AI-generated,50,cited,claims_v0.2.csv,A11,50%,same
+Other work,Airbnb: About 40% of customer support issues are settled without a person,40,cited,claims_v0.2.csv,B03,40%,same
+Other work,Atlassian: AI settles more than 70% of its customer service conversations,70,cited,claims_v0.2.csv,B06,70%,same
+Other work,Block: 70% of support inquiries are automated and settled by AI,70,cited,claims_v0.2.csv,B07,70%,same
+Other work,Google: Agents handle 75% of the queries to its advertising support by themselves,75,cited,claims_v0.2.csv,B02,75%,same
+Other work,OpenAI: Agents finish on their own an estimated 45% of the research tasks given to them that would take a person two to four hours,45,cited,claims_v0.2.csv,B01,0.452,per cent of 1
+Other work,Robinhood: About 75% of customer service tickets are answered by AI,75,cited,claims_v0.2.csv,B05,75%,same
+Other work,Snap: AI search settles over 92% of advertisers' visits to its help centre,92,cited,claims_v0.2.csv,B04,92%,same
+Other work,Spotify: About 70% of the ads it makes for partners in its Ads Manager are built with AI tools,70,cited,claims_v0.2.csv,B17,70%,same
+Other work,Klarna: Its service agent does the work of 850 people (figure of about March 2026),850,cited,claims_v0.2.csv,B14,850,same
+Other work,Meta: More than 70% of measured analytics output is AI-assisted,70,cited,claims_v0.2.csv,B11,70%,same
+Other work,SAP: 85% of customers' support tickets are headed off by self-service and AI,85,cited,claims_v0.2.csv,B10,85%,same
+Other work,Salesforce: An AI agent handles 100% of traffic on its help site,100,cited,claims_v0.2.csv,B13,100%,same
+Other work,"ServiceNow: AI settles 90% of cases in customer service, staff service and 'various tactical things'",90,cited,claims_v0.2.csv,B09,90%,same
+Output and speed,Coinbase: Pull requests per engineer are at 2.2 times the level of a year before,2.2,cited,claims_v0.2.csv,C08,2.2x Y/Y,same
+Output and speed,Robinhood: Commits per engineer are up 50% since the start of 2025,50,cited,claims_v0.2.csv,C09,up 50%,same
+Output and speed,Amazon: Some teams with swarms of agents see gains of 50 to 100 times in what they deliver,50,cited,claims_v0.2.csv,C05,50x,same
+Output and speed,Amazon: Some teams with swarms of agents see gains of 50 to 100 times in what they deliver,100,cited,claims_v0.2.csv,C05,100x gains,same
+Output and speed,Anthropic: Lines of code changed per contributor are at about 150 times the 2021 to 2024 average,150,cited,claims_v0.2.csv,C22,about 150 times,same
+Figures that change their base,Airbnb: About 40% of customer support issues are settled without a person,40,cited,claims_v0.2.csv,B03,approximately 40%,same
+Output and speed,"Microsoft: 'Three, four, 5x improvements in productivity'",5x,cited,claims_v0.2.csv,C04,5x improvements,same
+Figures that change their base,"Anthropic, two figures for code",80,cited,changes_v0.2.csv,Anthropic,more than 80%,same
+Figures that change their base,"Anthropic, two figures for code",96.4,cited,changes_v0.2.csv,Anthropic,96.4%,same
+Figures that change their base,"Airbnb, two figures for code",60,cited,changes_v0.2.csv,Airbnb,Nearly 60%,same
+Figures that change their base,"Coinbase, two figures for code",40,cited,changes_v0.2.csv,Coinbase,roughly 40%,same
+Figures that change their base,"Coinbase, two figures for code",100,cited,changes_v0.2.csv,Coinbase,100%,same
+Figures that change their base,"Google, two figures for code",50,cited,changes_v0.2.csv,Google,50% last fall,same
+Figures that change their base,"Google, two figures for code",75,cited,changes_v0.2.csv,Google,75% of all new code,same
+Figures that change their base,"Intuit, two figures for code",40,cited,changes_v0.2.csv,Intuit,40% of their code,same
+Figures that change their base,"Intuit, two figures for code",70,cited,changes_v0.2.csv,Intuit,70% of our pull requests,same
+Figures that change their base,"Snap, two figures for code",40,cited,changes_v0.2.csv,Snap,40% of new code,same
+Figures that change their base,"Spotify, two figures for code",73,cited,changes_v0.2.csv,Spotify,73%,same
+Figures that change their base,"Uber, two figures for code",10,cited,changes_v0.2.csv,Uber,more than 10%,same
+Figures that change their base,"Uber, two figures for code",70,cited,changes_v0.2.csv,Uber,70% of pull requests,same

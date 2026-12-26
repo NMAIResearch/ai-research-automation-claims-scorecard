@@ -1,0 +1,39 @@
+company,group,transcripts_read,documents_read,claims_in_set,note
+Anthropic,maker of large AI models,0,0,4,
+OpenAI,maker of large AI models,0,0,4,
+Microsoft,maker of large AI models,14,0,1,"No share of code since the 20 to 30% of April 2025, said of 'some of our projects'. One figure for productivity."
+Google,maker of large AI models,10,0,4,
+Meta,maker of large AI models,7,12,2,No share of code. The press reports internal targets.
+Amazon,maker of large AI models,12,0,1,"No share of code. Two statements of December 2026 speak of some of its teams, one of April of a single project."
+xAI,maker of large AI models,4,0,0,"The parent's calls were read. A share is claimed by an engineer without a name, which the rule leaves out."
+Mistral,maker of large AI models,0,0,1,
+DeepSeek,maker of large AI models,0,0,0,No figure found.
+Alibaba,maker of large AI models,4,0,0,"A press report puts it at 100% in its own words; the company's words were not found, so it is left out."
+Moonshot,maker of large AI models,0,0,0,No figure found.
+Baidu,maker of large AI models,4,0,0,"The press put its share at about half of new code in November 2025, before the period."
+Tencent,maker of large AI models,4,0,2,"Press reports of June 2026 say 'the great majority' of new code, in their own words."
+ByteDance,maker of large AI models,0,0,0,"A press report gives over 90% for one team, in its own words; left out for that reason."
+Salesforce,other large software and internet company,21,12,2,No share of code.
+Snap,other large software and internet company,6,12,3,
+Apple,other large software and internet company,6,0,0,No figure found.
+Nvidia,other large software and internet company,26,12,1,"One researcher's words on a supplier's page. Another supplier claims three times more code there, in its own words. A vice-president's '100x unlock' for experiments, 17 December 2026, is said of work on robots at large, not of the company's own staff."
+IBM,other large software and internet company,12,0,1,
+Oracle,other large software and internet company,8,0,0,"One remark without a number, from 2025, before the period."
+SAP,other large software and internet company,14,0,3,
+Adobe,other large software and internet company,7,0,0,No figure found.
+ServiceNow,other large software and internet company,19,3,1,
+Shopify,other large software and internet company,10,0,1,
+Intuit,other large software and internet company,13,0,3,
+Uber,other large software and internet company,10,9,2,The company's blog was not read; its share of code comes from a tracker.
+Airbnb,other large software and internet company,5,6,3,
+Spotify,other large software and internet company,7,6,3,
+Netflix,other large software and internet company,7,6,0,No figure found.
+Atlassian,other large software and internet company,14,12,2,
+Block,other large software and internet company,16,9,3,
+Coinbase,other large software and internet company,12,11,3,The company's blog was not read; its share of code comes from a tracker.
+Robinhood,other large software and internet company,15,0,2,The investor page was not read; its words come from calls and talks.
+Duolingo,other large software and internet company,6,0,1,
+Klarna,other large software and internet company,12,8,1,
+Cloudflare,other large software and internet company,10,6,2,
+Palantir,other large software and internet company,8,0,0,No figure found.
+Workday,other large software and internet company,7,8,2,
