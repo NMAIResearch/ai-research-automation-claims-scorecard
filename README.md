@@ -1,14 +1,10 @@
 # Notes on 58 Company Claims about How Much Work AI Does
 
-Version 0.2, 26 December 2026. NMAI Research.
+## Summary
 
-Data and program of the paper. It takes 58 claims that 27 companies made between 24 December 2025 and 24 December 2026 about the work AI does for them, and asks whether an outsider could check them.
+This repository holds version 0.2 (26 December 2026; all versions https://doi.org/10.5281/zenodo.21325372) of the paper, data and Python script testing 58 claims by 27 companies (24 December 2025 to 24 December 2026) about how much work AI does for them. No outside audit, independent confirmation or data for a recount was found behind any of the 58 (which does not make a figure false); 21 state the unit and base, and four have a published method. Of eight companies reporting AI's code share twice, six changed the base, while Google and Snap reported higher shares of new code. Sources were read on 24 December 2026 (one METR report 26 December 2026); for anyone checking company AI-work claims.
 
-- No outside audit, independent confirmation or data for a recount was found behind any of the 58. That does not make a figure false.
-- 21 of them state the unit counted and the base it is measured against. Four come with a published method.
-- Eight companies gave AI's share of their code for two dates. Six of them had changed the base of the share. The other two, Google and Snap, reported a higher share of new code.
-
-The sources were read on 24 December 2026, except for one METR report read on 26 December 2026. All versions of the paper: https://doi.org/10.5281/zenodo.21325372
+---
 
 ## Not a coder? Me neither
 
@@ -37,77 +33,59 @@ pages, tell me which one to open, one step at a time. At the end, tell me in one
 what you really opened and what came from memory.
 ```
 
-## Contents
+## How it works
+
+- Four tests score each claim (`yes` 1, `partial` 0.5, `no` 0; average is a convenience, not a validated metric): `base_defined` (unit and whole for a share, or unit and starting point for growth; full rule in `ENTRY_RULE.md`), `externally_audited`, `reproducible` and `independently_confirmed`.
+- `method_published`, `about_ai_research` and `about_customer_support` are informational and uncounted.
+- `source_id` points to `source_register.csv`; `[...]` joins two passages of one source, and a post in square brackets replaces a name. Saved copies belong to others and are excluded.
+- The marks are judgements set by an AI model and checked by a model of another company; both makers are graded here.
+
+## Files
 
 | File | Contents |
 |---|---|
-| `Company_Claims_on_AI_Work_v0.2.md` | The paper. |
-| `claims_v0.2.csv` | The 58 claims: the words of the source, who spoke, the measure counted, the marks and the reason for each. |
-| `changes_v0.2.csv` | The eight companies that gave AI's share of their code for two dates. |
-| `forecasts_v0.2.csv` | The five forecasts whose date has passed, and the evidence found for each. |
-| `red_lines_v0.2.csv` | The six lines that OpenAI, Anthropic and Google DeepMind drew for AI in their own research. |
-| `deepmind_pull_requests_v0.2.csv` | Google DeepMind's monthly shares, read by eye from a figure in its report of October 2026. |
-| `facts_v0.2.csv` | Every other statement that the paper takes from a source, with the words that carry it. |
-| `paper_figures.csv` | 141 figures as the paper prints them, each with the count or the words of a source that it has to agree with. |
-| `companies_searched_v0.2.csv` | The 38 companies, how much was read for each, and why some have no claim. |
-| `calls_read_v0.2.csv` | The 330 transcripts of calls and stage talks that were searched, with addresses. |
-| `documents_read_v0.2.csv` | The 132 letters, slides and transcripts from the companies' investor pages that were searched, with addresses. |
-| `source_register.csv` | The 94 sources: publisher, address, the day each was read and the hash of the copy. |
-| `ENTRY_RULE.md` | The rule for the choice of claims, written before the search, and the points settled during and after it. |
-| `reproduce_v0.2.py` | Prints every table, mark and count of the paper and compares the 141 figures. |
+| `Company_Claims_on_AI_Work_v0.2.md` | The paper (PDF on Zenodo). |
+| `reproduce_v0.2.py` | Prints every table, mark and count and checks all 141 paper figures. |
+| `ENTRY_RULE.md` | Pre-search inclusion rule and decisions settled during and after search. |
+| `claims_v0.2.csv`, `source_register.csv`, `paper_figures.csv` | The 58 claims, 94 sources (with dates and copy hashes) and 141 printed figures. |
+| Eight further v0.2 CSVs | `changes`, `forecasts`, `red_lines`, `deepmind_pull_requests`, `facts`, `companies_searched`, `calls_read`, `documents_read`; full list in [docs/DETAILS.md](docs/DETAILS.md#data-files). |
 
-The PDF is in the Zenodo record.
+## Limits
 
-## Reproduce the figures
+- Marks show how far an outsider can check a claim, not which figures are right or how capable AI is.
+- The 38 searched companies were picked by hand, so single statements may have been missed; "no" means nothing was found (no claim-by-claim search was run).
+- Many claims come from third-party transcripts that can misread single words.
+- Source hashes verify the saved copy; saving a live web page yourself gives a different hash.
+
+The paper has more under "Limits".
+
+## Reproduction
 
 ```bash
 python3 reproduce_v0.2.py
 ```
 
-It needs Python 3 and nothing else. The last line says whether all figures agree with the paper. If one does not, the program names it and ends with an error. Counts are worked out from the tables; a figure cited from a source is looked up in the quoted words of that source.
+Needs Python 3 only. The last line reports whether all 141 figures match the paper (failing with the mismatch if any differs). Counts come from the tables; cited figures are matched against quoted source text.
 
-## How to read the tables
+## Changes
 
-- `base_defined` is the first test. For a share, `yes` needs the unit and the whole it is taken from; for growth, the unit and the starting point. `ENTRY_RULE.md` has the whole rule.
-- `externally_audited`, `reproducible` and `independently_confirmed` are the other three. `yes` counts 1, `partial` 0.5 and `no` 0. The average is a convenience and no validated metric.
-- `method_published`, `about_ai_research` and `about_customer_support` are information and never count.
-- `source_id` leads to the address of the source in `source_register.csv`. `[...]` in a quotation joins two passages of one source. A post in square brackets stands for a name.
-- The marks are judgements. An AI model of Anthropic set them, and a model of Google checked them; both makers are graded here.
+Older files from versions 0.1 and 0.1.1 remain as history (`CHANGELOG.md` tracks corrections, with v0.2 holding where sections differ). Two unprinted v0.1.1 corrections (transposed v0 error counts of 2 counts and 3 claims plus repeated old check/average values, and an erroneous Google-model role note where records show draft review only) and the full older-files list stand in [docs/DETAILS.md](docs/DETAILS.md#older-files-and-further-corrections).
 
-The saved copies of the sources belong to others and are not part of this record.
+## AI assistance and interests
 
-## Limits
+The author directed the work and approved this version for release.
 
-- The marks show how far an outsider can check a claim, not which figures are right or how capable AI is.
-- The 38 companies were picked by hand, and single statements of theirs may have been missed.
-- "No" means that nothing was found. No search was made claim by claim.
-- Many claims come from transcripts made by others, which can get single words wrong.
-- A hash shows that the saved copy of a source is unchanged. A web page that you save yourself gives another one.
+| Model, maker | Harness | Work done | Its maker's interest |
+|----|----|----|--------|
+| Claude Opus 5.6, Anthropic | Claude Code 2.1.354 and 2.1.358 | Collection of the data, calculations, draft, wording check | Marked here: four of the 58 claims, two of the forecasts and two of the red lines; this model set every mark; Spotify's figures stand on a customer page of its maker; Snap's head praises Claude just before he gives his figure |
+| Gemini 4 Neon, Google | Antigravity 1.6.4 | Check of the facts against the sources, final wording | Marked here: four of the 58 claims, Google DeepMind's included, and two of the red lines |
+| GPT-6.3 Astra, OpenAI | Codex 0.180.0 | Check of the finished text against its evidence | Marked here: four of the 58 claims, one of the forecasts and two of the red lines; Nvidia's figure stands on a page of its maker about Nvidia's use of its product |
+| Gemini 4 Neon, Google | Antigravity 1.6.5 | Draft of this page | Marked here: four of the 58 claims, Google DeepMind's included, and two of the red lines |
+| Claude Fable 5.2, Anthropic | Claude Code 2.1.358 | Planning, check of the draft | Marked here: four of the 58 claims, two of the forecasts and two of the red lines; Spotify's figures stand on a customer page of its maker; Snap's head praises Claude just before he gives his figure |
 
-The paper has more under "Limits".
+These models are not neutral, and AI errors may survive review.
 
-## Older files
-
-These stay as history. Where they differ from the files above, the files above hold.
-
-- `CHANGELOG.md`: the corrections, version by version. Where its sections differ, the one for version 0.2 holds.
-- `AI_Automation_Claims_Scorecard_v0.1.1_2026-08-18.md`: the paper before this one.
-- `AI_Research_Automation_Scorecard_v0.1_2026-08-13.md`: the same text as version 0.1.1 under an older title and subtitle.
-- `claims_v0.1.csv` and `triggers_v0.1.csv`: the data of version 0.1.1. `red_lines_v0.2.csv` and `forecasts_v0.2.csv` have taken the place of the second.
-- `reproduce_v0.1.py`: it still prints the wrong count of independent checks, and says that hashes matched even when it checked none.
-- `SOURCES.md`: a guide to the 18 sources of August 2026.
-- `CORRECTIONS_v0_to_v0.1.md`: kept as published. It is not complete; use `CHANGELOG.md`.
-- `COI_v0.1.md`: an old statement of interests. The one in the paper has replaced it.
-- `LICENSE`: the full text of CC BY 4.0.
-
-## Further corrections, not in the paper
-
-- Version 0.1.1 said that 3 counts in version 0 were wrong when published, and that 2 claims already public had been missed. It was 2 counts and 3 claims. Its corrections file repeats the wrong count of independent checks and the wrong average.
-- The README, the guide to the sources, the corrections file and the Zenodo page of version 0.1.1 said that a Google model helped with retrieval, calculation and drafting. By the author's records it reviewed the draft, as the paper said.
-
-## AI assistance and checks
-
-Written with AI assistance: Claude Opus 5.6 (Anthropic) collected the data, set the marks and wrote the draft, and Gemini 4 Neon (Google) checked the facts against the sources and gave the text its final wording. GPT-6.3 Astra (OpenAI) checked the finished text against its evidence. Claims of all three companies are marked here, so these models are not neutral, and AI errors may survive review. The author directed the work and approved this version for release. The paper names every model that helped and the interest of its maker.
+No warranty is offered beyond the terms of the CC BY 4.0 licence. Independent analysis and open-science documentation only, not investment advice.
 
 ## Licence
 

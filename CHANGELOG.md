@@ -2,6 +2,10 @@
 
 What a reader of the published versions should know. The full comparison of version 0 with version 0.1 is in [CORRECTIONS_v0_to_v0.1.md](CORRECTIONS_v0_to_v0.1.md). Published files are not changed afterwards; a correction comes with the next version. Where the parts below differ, the part on version 0.2 holds.
 
+## 1 January 2027
+
+- The README now starts with a Summary and links to `docs/DETAILS.md` for the full file table, older version files and unprinted v0.1.1 correction notes (no paper or data file changed).
+
 ## Version 0.2, 26 December 2026
 
 The files of version 0.2 carry their own names. The files of versions 0 and 0.1 stay here as history.
