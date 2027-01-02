@@ -71,17 +71,17 @@ Needs Python 3 only. The last line reports whether all 141 figures match the pap
 
 Older files from versions 0.1 and 0.1.1 remain as history (`CHANGELOG.md` tracks corrections, with v0.2 holding where sections differ). Two unprinted v0.1.1 corrections (transposed v0 error counts of 2 counts and 3 claims plus repeated old check/average values, and an erroneous Google-model role note where records show draft review only) and the full older-files list stand in [docs/DETAILS.md](docs/DETAILS.md#older-files-and-further-corrections).
 
-## AI assistance and interests
+## AI assistance
 
 The author directed the work and approved this version for release.
 
-| Model, maker | Harness | Work done | Its maker's interest |
-|----|----|----|--------|
-| Claude Opus 5.6, Anthropic | Claude Code 2.1.354 and 2.1.358 | Collection of the data, calculations, draft, wording check | Marked here: four of the 58 claims, two of the forecasts and two of the red lines; this model set every mark; Spotify's figures stand on a customer page of its maker; Snap's head praises Claude just before he gives his figure |
-| Gemini 4 Neon, Google | Antigravity 1.6.4 | Check of the facts against the sources, final wording | Marked here: four of the 58 claims, Google DeepMind's included, and two of the red lines |
-| GPT-6.3 Astra, OpenAI | Codex 0.180.0 | Check of the finished text against its evidence | Marked here: four of the 58 claims, one of the forecasts and two of the red lines; Nvidia's figure stands on a page of its maker about Nvidia's use of its product |
-| Gemini 4 Neon, Google | Antigravity 1.6.5 | Draft of this page | Marked here: four of the 58 claims, Google DeepMind's included, and two of the red lines |
-| Claude Fable 5.2, Anthropic | Claude Code 2.1.358 | Planning, check of the draft | Marked here: four of the 58 claims, two of the forecasts and two of the red lines; Spotify's figures stand on a customer page of its maker; Snap's head praises Claude just before he gives his figure |
+| Model, maker | Harness | Work done |
+|----|----|----|
+| Claude Opus 5.6, Anthropic | Claude Code 2.1.354 and 2.1.358 | Collection of the data, calculations, draft, wording check |
+| Gemini 4 Neon, Google | Antigravity 1.6.4 | Check of the facts against the sources, final wording |
+| GPT-6.3 Astra, OpenAI | Codex 0.180.0 | Check of the finished text against its evidence |
+| Gemini 4 Neon, Google | Antigravity 1.6.5 | Draft of this page |
+| Claude Fable 5.2, Anthropic | Claude Code 2.1.358 | Planning, check of the draft |
 
 These models are not neutral, and AI errors may survive review.
 
